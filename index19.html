@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+</head>
+<body>
+<script>
+    let arr = [4, 6, 2, 4, 6, 7, 2, 4, 7, 7, 7, 3, 6, 6, 6, 3];
+let appear=[]
+    let b=[]
+    let counting=0
+    let sumcount=0
+    let appearlagerst=[]
+    for (let i = 0; i < arr.length; i++){
+          let counted=0
+        for(let j = 0; j < counting; j++){
+            if(arr[i]===appear[j]){
+                counted++;
+            }
+        }
+        if(counted===0){
+            let count=0
+            for(let k = 0; k < arr.length; k++){
+                if(arr[i]===arr[k]){
+                    count++;
+                }
+            }
+
+            if(count>=sumcount){
+                sumcount=count;
+                appearlagerst[counting]=arr[i]
+
+            }
+            appear[counting]=arr[i]
+            counting++
+
+
+        }
+
+    }
+L
+</script>
+</body>
+</html>

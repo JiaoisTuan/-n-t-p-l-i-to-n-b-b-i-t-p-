@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<input id="input" type="text" oninput="caculate()"> is : <span id="result"></span>
+
+<script>
+function caculate(){
+    let input = Number(document.getElementById("input").value);
+    let prime=true
+    if(input<2){
+        document.getElementById("result").innerHTML =  `${input} not is prime `;
+        return;
+    }
+    for(let i = 2; i <input ; i++){
+        if(input%i===0){
+            prime=false;
+            break;
+        }
+    }
+    if(prime){
+        document.getElementById("result").innerHTML =  `${input} is prime `;
+
+    }else {
+        document.getElementById("result").innerHTML =  `${input} is not prime `;
+    }
+}
+</script>
+</body>
+</html>
